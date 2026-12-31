@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vite/
+*.local
+.env
+.env.*
+deliverables/*.webm
+deliverables/tmp_*
+__pycache__/
+*.pyc
